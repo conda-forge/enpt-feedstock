@@ -53,6 +53,7 @@ requirements:
     - utm
   run_constraints:
     - eccodes !=2.42.0  # classified as suspicous by ESET on Windows
+    - ray-core <1.59  # enpt>1.5.0 provides support for ray-core>=1.59
 
 tests:
   - python:
