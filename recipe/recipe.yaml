@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/enpt-${{ version }}.tar.gz
-  sha256: TBD
+  sha256: 3a441309fbcd5a8d1f971477aec680646b041b75fe27bc0a68a4ce78a5345655
 
 build:
   number: 0
